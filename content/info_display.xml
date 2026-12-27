@@ -1,0 +1,7 @@
+<collectibles>
+	<collectible id="0">
+		<info text="Quality 0 and 1 items are automatically rerolled"/>
+		<info text="Quality 2 items have a 33% chance to be automatically rerolled"/>
+		<info text="Items are rerolled by decreasing their ID, like Spindown Dice"/>
+	</collectible>
+</collectibles>

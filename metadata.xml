@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Tainted Lost Birthright</name>
+    <directory>tainted-lost-birthright</directory>
+    <description>Replaces Tainted Lost's Birthright with a Sacred Orb that works like Spindown Dice: items of quality 0 and 1 (and 33% of quality 2) are automatically rerolled into the next lower ID that Tainted Lost can find and has not shown up yet.</description>
+    <version>1.2</version>
+    <visibility>Private</visibility>
+    <tag id="Lua"/>
+    <tag id="Items"/>
+</metadata>

@@ -1,0 +1,5 @@
+<items gfxroot="gfx/items/" version="1">
+	<!-- main.lua finds this item by its name: the surrounding spaces tell it apart from the vanilla one. -->
+	<!-- info_display.xml refers to this id. -->
+	<passive id="0" name="  Birthright  " description="Counting down to greatness" gfx="Collectibles_619_Birthright.png" quality="3" tags="nocantrip" hidden="true" />
+</items>
