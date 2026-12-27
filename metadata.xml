@@ -2,9 +2,32 @@
 <metadata>
     <name>Tainted Lost Birthright</name>
     <directory>tainted-lost-birthright</directory>
-    <description>Replaces Tainted Lost's Birthright with a Sacred Orb that works like Spindown Dice: items of quality 0 and 1 (and 33% of quality 2) are automatically rerolled into the next lower ID that Tainted Lost can find and has not shown up yet.</description>
-    <version>1.2</version>
-    <visibility>Private</visibility>
-    <tag id="Lua"/>
+    <id>3864104829</id>
+    <description>Replaces Tainted Lost's Birthright. Instead of an extra life, it now works like [b]Sacred Orb[/b] with [b]Spindown Dice[/b] rerolls.
+
+[h1]What it does[/h1]
+[list]
+[*]Quality 0 and 1 items are always rerolled
+[*]Quality 2 items have a 33% chance to be rerolled
+[*]Rerolling lowers the item's ID, like Spindown Dice, until it reaches an item Tainted Lost can normally find
+[*]Items that already showed up in the run are skipped, so rerolls don't give you repeats
+[*]Quest items are never rerolled
+[/list]
+
+The in-game item description is updated too. Other characters keep their normal Birthright.
+
+[h1]Compatibility[/h1]
+Made for Repentance+ (v1.9.7.22). REPENTOGON is not required.
+
+[h1]Known limitations[/h1]
+[list]
+[*]A Birthright summoned with Lemegeton is not replaced, so it may still grant the original extra life
+[*]In co-op with other characters, or with Glitched Crown, the pedestal shows the original description until Tainted Lost picks it up
+[/list]
+
+Source code: https://github.com/tukpot/tainted-lost-birthright</description>
+    <version>1.4</version>
+    <visibility>Public</visibility>
     <tag id="Items"/>
+    <tag id="Tweaks"/>
 </metadata>
